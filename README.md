@@ -45,7 +45,7 @@
 
 * 주요 KPI · 과금·어뷰저 · 리텐션·퍼널 · 재화 획득
 * 대시보드: [한국어](https://public.tableau.com/app/profile/daun.k/viz/261117_astrasia/Overview)
-* [GitHub Repository](#)
+* [GitHub Repository](https://github.com/daun-k/mmorpg-liveops-analytics#tableau-대시보드-astrasia-online-mmorpg-kpi-대시보드)
 
 ### 2025년 1월 BOOM 이용자 행태
 
