@@ -17,8 +17,7 @@
 
 ### Steam 인기 게임 TOP 100 분석
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/93d5d0b6-f5b4-455b-954a-e29ca4af1552" />
-
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/e6ecb2b6-62b1-44c9-a22c-df1863f4f861" />
 
 * 동시 접속자 · 장르별 비중 · 평점 분석
 * 대시보드: [한국어](https://datastudio.google.com/u/0/reporting/004c0505-cef9-446d-a563-f1596c115398/page/Uua7F?hl=ko) · [English](https://datastudio.google.com/u/0/reporting/4b168f0a-d542-476a-8b15-0063b32bafc2/page/Uua7F?hl=en)
