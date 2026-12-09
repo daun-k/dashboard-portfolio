@@ -17,7 +17,7 @@ A collection of interactive data analysis dashboards built with various BI tools
 
 ### Steam Top 100 Games Analysis
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/b6eac23c-7edc-478a-be23-baa6fa6f9824" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/76bf648f-bd8c-445c-a242-51bdd90f4ace" />
 
 
 * Concurrent Players · Genre Share · Ratings
