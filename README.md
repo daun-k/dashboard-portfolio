@@ -23,6 +23,7 @@
 * 대시보드: [한국어](https://datastudio.google.com/u/0/reporting/004c0505-cef9-446d-a563-f1596c115398/page/Uua7F?hl=ko) · [English](https://datastudio.google.com/u/0/reporting/4b168f0a-d542-476a-8b15-0063b32bafc2/page/Uua7F?hl=en)
 * [GitHub Repository](https://github.com/daun-k/steam-top100-player-analysis)
 
+<!--
 ### 카페 베이커리 매출 현황 분석
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/71a159eb-9be1-4b0c-8a28-2ecbf47ef61e" />
@@ -31,6 +32,7 @@
 * 매출 · 메뉴별 판매량 · 시간대별 추이
 * 대시보드: [한국어](https://datastudio.google.com/u/2/reporting/b7da5c91-bd17-4853-aea8-6b74544ef9d2/page/p8B7F)
 * [GitHub Repository](https://github.com/daun-k/cafe-bakery-sales)
+-->
 
 ---
 
@@ -52,4 +54,6 @@
 
 * 이용자 구성 분석 · 음악 재생 행태 · 일별 이용 추이
 * 대시보드: [한국어](https://public.tableau.com/app/profile/daun.k/viz/20251BOOM_17750116444780/BOOM)
+<!--
 * [GitHub Repository](#)
+-->
